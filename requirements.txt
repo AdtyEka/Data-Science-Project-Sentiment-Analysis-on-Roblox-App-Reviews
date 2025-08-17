@@ -1,0 +1,36 @@
+# Requirements untuk Proyek Analisis Sentimen Deep Learning - Ulasan Aplikasi Roblox
+# ============================================================================
+
+# Data manipulation dan analisis
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Visualisasi data
+matplotlib>=3.5.0
+seaborn>=0.11.0
+wordcloud>=1.9.0
+
+# Machine Learning
+scikit-learn>=1.1.0
+scipy>=1.9.0
+
+# Natural Language Processing
+nltk>=3.7
+textblob>=0.17.0
+sastrawi>=1.0.1
+
+# Text processing dan emoji handling
+emoji>=2.0.0
+unicodedata2>=14.0.0
+
+# Web scraping (optional - jika diperlukan untuk mengambil data baru)
+google-play-scraper>=1.2.0
+requests>=2.28.0
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional utilities
+tqdm>=4.64.0
+regex>=2022.0.0 
